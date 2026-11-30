@@ -6,11 +6,24 @@
 ## FlashHit Full revamped and code optimized version
 ## Welcome to pixelmod madness!
 
-# DEV version are randomly updated, use at own risc
 
+# Welcome to Version 2.5.4
+# Update: 30-11-2026
+- Making vehicles more yoga compatible
+- (Based on the yoga tweak for the mortar)
+- Basicly every vehicle and gadget got tweaked
 
+# However, these 4 vehicles refused the yoga class
+- M1Abrams main tank cannon
+- T90 main tank cannon
+- M1128-Stryker main tank cannon
+- 2S25-SPRUT_SD main tank cannon
 
-# Welcome to Version 2.5.2
+# Welcome to Version 2.5.3
+# Update: 22-11-2026
+- Tweaked GunMaster maploaders
+
+# Version 2.5.2
 # Update: 17-03-2026
 - Decrease lock range stinger/igla and Javelin
 

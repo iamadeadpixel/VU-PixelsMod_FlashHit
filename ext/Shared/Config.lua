@@ -7,6 +7,11 @@ Config = {
 	Enabled = true,
 	ByFileName = { -- This is the directory name and filename
 
+		Yoga = {
+		Yoga = true,
+
+		},
+
 		-- Pimped ammo for gunmaster mode
 		Gunmaster = {
 		-- tweaked gunmaster weapons
@@ -129,10 +134,59 @@ Config = {
 	},
 
 	ByName = {
-	-- Shared weapon data
-	Shared_Heat_Seekers = true,
+		-- Yoga mod, Make vehicles/gadgets more flexible
+		-- Gadgets
+		Yoga_M224_Mortar = true,
+		Yoga_EODBot = true,
+		Yoga_MAV = true,
+		Yoga_SOFLAM = true,
+		Yoga_Kornet = true,
+		Yoga_TOW = true,
+
+		-- land vehicles
+		Yoga_GrowlerITV = true,
+		Yoga_VDV_Buggy = true,
+		Yoga_DPV = true,
+
+		-- Heavy atack vehicles
+		Yoga_T90 = true,
+		Yoga_M1Abrams = true,
+		Yoga_M1128_Stryker = true,
+		Yoga_2S25_SPRUT_SD = true,
+		Yoga_STAR_1466_BM23 = true,
+		Yoga_HIMARS_M142 = true,
+
+		-- Water vehicles
+		Yoga_RHIB1 = true,
+		Yoga_RHIB2 = true,
+		Yoga_AAV_7A1 = true,
+
+		-- Air vehicles
+		Yoga_Venom = true,
+		Yoga_KA60_Kasatka = true,
+		Yoga_AC130 = true,
+
+		-- Light atack vehicles
+		Yoga_GAZ_3937_Vodnik = true,
+		Yoga_HumveeArmored = true,
+		Yoga_BMP2 = true,
+		Yoga_LAV25 = true,
+		Yoga_Mobile_AA_RU = true,
+		Yoga_Mobile_AA_US = true,
+		Yoga_BTR90 = true,
+		Yoga_Humvee_ASRAD = true,
+		Yoga_LAV25_Paradrop = true,
+		Yoga_VodnikPhoenix = true,
+		Yoga_BMP2_Paradrop = true,
+		Yoga_VodnikModified_V2 = true,
+		Yoga_VanModified = true,
+		Yoga_HumveeModified = true,
 
 
+
+
+		-- Shared weapon data
+		Shared_Heat_Seekers = true,
 
 		-- Player stuff
 		-- Directory: PlayerMovement

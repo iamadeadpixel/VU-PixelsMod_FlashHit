@@ -20,7 +20,7 @@ MOD.Crossbow = {
 					maxAngle = 5.0, -- 0.0
 					increasePerShot = 0.8 -- 0.0
 				}
-				},
+			},
 			ammo = {
 				magazineCapacity = 1, -- 1
 				numberOfMagazines = 30 -- 10
@@ -31,7 +31,7 @@ MOD.Crossbow = {
 			},
 			shot = {
 				initialSpeed = {
-					z = 300.0 -- 100.0
+					z = 300.0    -- 100.0
 				},
 				numberOfBulletsPerShell = 5, -- 1
 				numberOfBulletsPerShot = 3 -- 1
@@ -106,9 +106,9 @@ MOD.M15_Mine = {
 	["49F4451D-D64E-45E5-BC96-B39CE8BC4D10"] = {
 		-- ExplosionPackEntityData
 		["D936971A-354B-49B7-BCCA-4FE01B68D395"] = {
-			maxCount = 16, -- 6
+			maxCount = 16,           -- 6
 			maxAttachableInclination = 180.0, -- 15.0
-			health = 1.0 -- 50.0
+			health = 1.0             -- 50.0
 		}
 	}
 }
@@ -130,7 +130,7 @@ MOD.SMAW = {
 		-- FiringFunctionData
 		["AB8577C5-D5F9-4A17-BEB2-2E153E171630"] = {
 			ammo = {
-				magazineCapacity = 4, -- 1
+				magazineCapacity = 4,  -- 1
 				numberOfMagazines = 6, -- 4 (2x multiplier)
 				autoReplenishDelay = 0.5, -- 5.0
 				ammoBagPickupDelayMultiplier = 0.5 -- 2.5
@@ -156,7 +156,7 @@ MOD.RPG = {
 		-- FiringFunctionData
 		["7584D16E-6B77-4A7B-BEEE-15DA5EF98E2E"] = {
 			ammo = {
-				magazineCapacity = 4, -- 1
+				magazineCapacity = 4,  -- 1
 				numberOfMagazines = 6, -- 4 (2x multiplier)
 				autoReplenishDelay = 0.5, -- 5.0
 				ammoBagPickupDelayMultiplier = 0.5 -- 2.5
@@ -172,24 +172,24 @@ MOD.Javelin = {
 	["F4C6BD34-0D15-11E0-99FE-EA6897C76A7E"] = {
 		-- LockingWeaponData
 		["F3150F93-C300-43A1-96AA-9453DBD159E8"] = {
-			isGuided = true, -- false
+			isGuided = true,   -- false
 			isGuidedWhenZoomed = true, -- false
 			fireOnlyWhenLockedOn = true -- true
 		},
 		-- LockingControllerData
 		["31745EFE-125F-481C-940D-D9F76EB41116"] = {
-			lockTime = 0.5, -- 1.5
-			releaseTime = 0.2, -- 1.0
+			lockTime = 0.5,         -- 1.5
+			releaseTime = 0.2,      -- 1.0
 			releaseOnNewTargetTime = 0.5, -- 0.5
-			rayLength = 600.0, -- 500.0
+			rayLength = 600.0,      -- 500.0
 			lockOnVisibleTargetsOnly = true, -- false
---			acceptanceAngle = 15.0, -- 5.0
---			lockOnEmptyVehicles = false -- true
+			--			acceptanceAngle = 15.0, -- 5.0
+			--			lockOnEmptyVehicles = false -- true
 		},
 		-- FiringFunctionData
 		["C1CE96A7-C9DD-43B3-822F-1B5BAC0F331A"] = {
 			ammo = {
-				magazineCapacity = 4, -- 1
+				magazineCapacity = 4,  -- 1
 				numberOfMagazines = 5, -- 2 (2x multiplier)
 				autoReplenishDelay = 0.5, -- 5.0
 				ammoBagPickupDelayMultiplier = 0.5 -- 2.5
@@ -230,10 +230,10 @@ MOD.Igla = {
 		},
 		-- LockingControllerData
 		["CDC3C3F1-C14A-43D4-B97B-68C286DEFEA8"] = {
-			lockTime = 0.5, -- 1.25
-			releaseTime = 0.2, -- 0.5
+			lockTime = 0.5,         -- 1.25
+			releaseTime = 0.2,      -- 0.5
 			releaseOnNewTargetTime = 0.5, -- 1.5
-			rayLength = 500.0, -- 400.0
+			rayLength = 500.0,      -- 400.0
 			lockOnVisibleTargetsOnly = true, -- true
 			acceptanceAngle = 10.0, -- 5.0
 			lockOnEmptyVehicles = false -- false
@@ -241,7 +241,7 @@ MOD.Igla = {
 		-- FiringFunctionData
 		["CE53E1AB-2B5B-4844-97B7-5A4990EB3913"] = {
 			ammo = {
-				magazineCapacity = 4, -- 1
+				magazineCapacity = 4,  -- 1
 				numberOfMagazines = 12, -- 3 Also multiplier x2
 				autoReplenishDelay = 0.5, -- 5.0
 				ammoBagPickupDelayMultiplier = 0.5 -- 2.5
@@ -261,18 +261,18 @@ MOD.Stinger = {
 		},
 		-- LockingControllerData
 		["41810442-CE99-42F8-96C4-FDC50F349DC4"] = {
-			lockTime = 0.5, -- 1.25
-			releaseTime = 0.2, -- 0.5
+			lockTime = 0.5,         -- 1.25
+			releaseTime = 0.2,      -- 0.5
 			releaseOnNewTargetTime = 0.5, -- 1.5
-			rayLength = 500.0, -- 400.0
+			rayLength = 500.0,      -- 400.0
 			lockOnVisibleTargetsOnly = true, -- true
---			acceptanceAngle = 2.0, -- 10.0
+			--			acceptanceAngle = 2.0, -- 10.0
 			lockOnEmptyVehicles = false -- false
 		},
 		-- FiringFunctionData
 		["2EEC7BB1-BFD2-41C5-AFEF-C36A61BB9E6D"] = {
 			ammo = {
-				magazineCapacity = 4, -- 1
+				magazineCapacity = 4,  -- 1
 				numberOfMagazines = 12, -- 3 Also multiplier x2
 				autoReplenishDelay = 0.5, -- 5.0
 				ammoBagPickupDelayMultiplier = 0.5 -- 2.5
@@ -297,7 +297,7 @@ MOD.Grenades = {
 		-- FiringFunctionData
 		["04E1FA90-5B6E-4316-862C-15EB89652441"] = {
 			ammo = {
-				magazineCapacity = 1, -- 1
+				magazineCapacity = 1,  -- 1
 				numberOfMagazines = 10, -- 1
 				autoReplenishDelay = 0.5, -- 5.0
 				ammoBagPickupDelayMultiplier = 0.5 -- 5.0
@@ -365,10 +365,10 @@ MOD.Claymore = {
 		-- ExplosionPackEntityData
 		["AA3BA4F5-2F8E-65FD-016A-D1E6F8C870FB"] = {
 			timeToLiveOnPlayerDeath = 0, -- Default = 1.0
-			timeToLive = 300, -- Default = 0.0
+			timeToLive = 300,   -- Default = 0.0
 			detonateOnTimeout = true, -- Default = False
-			health = 5.0, -- 50.0
-			maxCount = 16 -- 2
+			health = 5.0,       -- 50.0
+			maxCount = 16       -- 2
 		}
 	}
 }
@@ -380,17 +380,17 @@ MOD.Ammobag = {
 	["04CD683B-1F1B-11E0-BBD1-F7235575FD24"] = {
 		-- SupplySphereEntityData
 		["4AE515CE-846D-6070-5F56-1285B7E8E187"] = {
-			maxCount = 4, -- 1
+			maxCount = 4,           -- 1
 			receivesExplosionDamage = false, -- true
 			supplyData = {
 				healing = {
-					radius = 12, -- 3.5
+					radius = 12,    -- 3.5
 					supplyIncSpeed = 3.0, -- 0.0
 					supplyPointsRefillSpeed = 1.0, -- 0.0
 					supplyPointsCapacity = 1.0 -- 0.0
 				},
 				ammo = {
-					radius = 12.0, -- 3.5
+					radius = 12.0,  -- 3.5
 					supplyIncSpeed = 1.5, -- 1.0
 					infiniteCapacity = true, -- true
 					supplyPointsRefillSpeed = 1.0, -- 0.0
@@ -409,18 +409,18 @@ MOD.Medikit = {
 	["1D6061B2-2234-11E0-92F5-C9B649EF6972"] = {
 		-- SupplySphereEntityData
 		["A867A678-615B-3FA6-7AF5-0DEE6ED69EA0"] = {
-			maxCount = 4, -- 1
+			maxCount = 4,           -- 1
 			receivesExplosionDamage = false, -- true
 			supplyData = {
 				healing = {
-					radius = 12, -- 3.5
+					radius = 12,    -- 3.5
 					supplyIncSpeed = 18.0, -- 12.0
 					infiniteCapacity = true, -- true
 					supplyPointsRefillSpeed = 1.0, -- 0.0
 					supplyPointsCapacity = 1.0 -- 1.0
 				},
 				ammo = {
-					radius = 12, -- 3.5
+					radius = 12,    -- 3.5
 					supplyIncSpeed = 0.5, -- 0.0
 					infiniteCapacity = true, -- false
 					supplyPointsRefillSpeed = 1.0, -- 0.0
@@ -522,24 +522,6 @@ MOD.M224_Mortar = {
 				rateOfFire = 50.0 -- 300.0
 			}
 		},
-		-- ChildRotationBodyData
-		["047678CD-F731-4B09-A4F1-DBFE526CB6E6"] = {
-			angularMomentumMultiplier = 750.0, -- 100.0
-			angularConstraintMin = -360.0, -- -45.0
-			angularConstraintMax = 360.0, -- 44.0
-		},
-		-- ChildRotationBodyData
-		["D0E48E36-0DEC-46CB-8981-BA3C281DDD9A"] = {
-			angularMomentumMultiplier = 750.0, -- 150.0
-			angularConstraintMin = -5.0, -- -9.0
-			angularConstraintMax = 10.0, -- 14.5
-		},
-		-- ChildRotationBodyData
-		["B4D5D0FF-9A9A-4205-8FD1-1F9188F62F45"] = {
-			angularMomentumMultiplier = -750.0, -- -150.0
-			angularConstraintMin = -26.0, -- -16.0
-			angularConstraintMax = 60.0, -- 25.0
-		}
 	},
 	-- FX/Vehicles/Misc/FX_40mm_Smoke
 	["6A2C27D9-D455-458D-A542-C212C6F8F69C"] = {
@@ -570,7 +552,7 @@ MOD.Repairtool = {
 		["4D509E54-0572-4D7D-BF49-3D83AFCFD73D"] = {
 			shot = {
 				initialSpeed = {
-					z = 12.0 -- 1.8 (Repair range)
+					z = 12.0    -- 1.8 (Repair range)
 				},
 				numberOfBulletsPerShell = 3 -- 1
 			},
