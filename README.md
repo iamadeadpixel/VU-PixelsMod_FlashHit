@@ -6,8 +6,6 @@
 ## FlashHit Full revamped and code optimized version
 ## Welcome to pixelmod madness!
 
-# DEV version are randomly updated, use at own risc
-
 # Welcome to Version 2.5.5
 # Update: 03-12-2026
 - Added mising vehicles with the yoga patch
