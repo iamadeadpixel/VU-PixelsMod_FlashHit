@@ -6,18 +6,31 @@
 ## FlashHit Full revamped and code optimized version
 ## Welcome to pixelmod madness!
 
+# DEV version are randomly updated, use at own risc
 
-# Welcome to Version 2.5.4
-# Update: 30-11-2026
+# Welcome to Version 2.5.5
+# Update: 03-12-2026
+- Added mising vehicles with the yoga patch
+
+# Version 2.5.4
+# Update: 17-11-2026
 - Making vehicles more yoga compatible
 - (Based on the yoga tweak for the mortar)
-- Basicly every vehicle and gadget got tweaked
+- These vehicles/gadgets went to the yoga class
+- M1Abrams (Gunner and laserpainter) / T90 (Gunner and laserpainter)
+- M224 Mortar / Tow2 / Kornet / Mobile AA (RU/US)
+- Growler ITV (Gunner) / VDV Buggy (Gunner) / MAV /SOFLAM
+- EODBot / GAZ-3937_Vodnik / BMP2 / LAV25 / M114 HumveeArmored
+- RHIB / AAV_7A1 / Venom / KA-60_Kasatka / DPV / BTR90
+- Humvee_ASRAD / VodnikPhoenix / LAV25_Paradrop / BMP2_Paradrop
+- STAR_1466 (BM23) / HIMARS (M142) / AC130
+- VodnikModified_V2 (Bursak) / VanModified (Rhino) (US/RU) / HumveeModified (Phoenix)
+- 
 
-# However, these 4 vehicles refused the yoga class
-- M1Abrams main tank cannon
-- T90 main tank cannon
-- M1128-Stryker main tank cannon
-- 2S25-SPRUT_SD main tank cannon
+- M1Abrams main tank cannon refuse to obay yoga class
+- T90 main tank cannon refuse to obay yoga class
+- M1128-Stryker main tank cannon refuse to obay yoga class 
+- 2S25-SPRUT_SD main tank cannon refuse to obay yoga class
 
 # Welcome to Version 2.5.3
 # Update: 22-11-2026

@@ -1,8 +1,8 @@
 {
     "Name": "pixelmod revamped",
     "Description": "pimped gadgets for Battlefield 3: Venice Unleashed",
-    "Version": "2.5.4",
-    "Reason": "Vehicle yoga tweak",
+    "Version": "2.5.5",
+    "Reason": "Added missing yoga vehicles",
     "Authors": [ "iamadeadpixel" ],
     "HasVeniceEXT": true,
     "Dependencies": {
