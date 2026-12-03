@@ -1,221 +1,9 @@
 --[[
-For some reason the main cannon refuse to go to the yoga class on these vehicles
+At here, all yoga tweaks are working as it should be
 ]]
 
-MOD.Yoga_M1Abrams = {
-	-- Vehicles\Land vehicles\Heavy Atack Vehicles\M1A2 Abraham US\M1Abrams.txt
-	["B069BA89-EECF-11DD-8117-9421284A74E5"] = {
-		-- ChildRotationBodyData
-		["B06A091B-EECF-11DD-8117-9421284A74E5"] = {
-			angularMomentumMultiplier = 90.0, -- 120.0 (Main cannon horizontal speed)
-			angularConstraintMin = 0.0, -- 0.0
-			angularConstraintMax = 0.0, -- 0.0
-		},
-		-- ChildRotationBodyData
-		["B06A091C-EECF-11DD-8117-9421284A74E5"] = {
-			angularMomentumMultiplier = 90.0, -- 120.0 (Main cannon vertical speed)
-			angularConstraintMin = -80.0, -- -20.0 (For some dumb reason this is not working)
-			angularConstraintMax = 30.0, -- 0.0 (For some dumb reason this is not working)
-		},
-		--
-		-- ChildRotationBodyData
-		["B06A092D-EECF-11DD-8117-9421284A74E5"] = {
-			angularMomentumMultiplier = 300.0, -- 750.0 (Gunner vertical speed)
-			angularConstraintMin = -75.0, -- -45.0
-			angularConstraintMax = 25.0, -- 15.0
-		},
-		-- ChildRotationBodyData
-		["B06A092B-EECF-11DD-8117-9421284A74E5"] = {
-			angularMomentumMultiplier = 300.0, -- 750.0 (Gunner horizontal speed)
-			angularConstraintMin = 0.0, -- 0.0
-			angularConstraintMax = 0.0, -- 0.0
-		},
-		--
-		-- ChildRotationBodyData (vertical movement speed)
-		["F93BA01C-E7F6-49F4-B054-22FCB2ACB552"] = {
-			angularMomentumMultiplier = 300.0, -- 750.0 (Soflam vertical speed)
-			angularConstraintMin = -75.0, -- -45.0
-			angularConstraintMax = 25.0, -- 15.0
-		},
-		-- ChildRotationBodyData
-		["A0F1EBB8-0BE7-4A62-9C5B-3B5D09B4D2B0"] = {
-			angularMomentumMultiplier = 300.0, -- 750.0 (Soflam horizontal speed)
-			angularConstraintMin = 0.0, -- 0.0
-			angularConstraintMax = 0.0, -- 0.0
-		}
-	},
-}
-
--- -------
-
-MOD.Yoga_T90 = {
-	-- Vehicles\Land vehicles\Heavy Atack Vehicles\T90 RU\T90.txt
-	["60106974-DD7D-11DD-A030-B04E425BA11E"] = {
-		-- ChildRotationBodyData
-		["7A94817C-DD7D-11DD-A030-B04E425BA11E"] = {
-			angularMomentumMultiplier = 90.0, -- 120.0 (Main gun vertical speed)
-			angularConstraintMin = -60.0, -- -20.0 (For some dumb reason this is not working)
-			angularConstraintMax = 25.0, -- 4.0 (For some dumb reason this is not working)
-		},
-		-- ChildRotationBodyData
-		["7A948177-DD7D-11DD-A030-B04E425BA11E"] = {
-			angularMomentumMultiplier = 90.0, -- 120.0 (Main gun horizontal speed)
-			angularConstraintMin = 0.0, -- 0.0
-			angularConstraintMax = 0.0, -- 0.0
-		},
-		--
-		-- ChildRotationBodyData
-		["7683F348-7AC1-4D5E-9555-531B3B31CD2B"] = {
-			angularMomentumMultiplier = 300.0, -- 750.0 (Gunner vertical speed)
-			angularConstraintMin = -75.0, -- -45.0
-			angularConstraintMax = 25.0, -- 15.0
-		},
-		-- ChildRotationBodyData
-		["8B0373EB-9477-469E-AB5D-8DC1E5BEC93D"] = {
-			angularMomentumMultiplier = 300.0, -- 750.0 (Gunner horizontal speed)
-			angularConstraintMin = 0.0, -- 0.0
-			angularConstraintMax = 0.0, -- 0.0
-		},
-		--
-		-- ChildRotationBodyData (vertical movement speed)
-		["DE847392-811D-4C1C-BEE0-1E16C2FE1AE2"] = {
-			angularMomentumMultiplier = 300.0, -- 750.0 (Soflam vertical speed)
-			angularConstraintMin = -75.0, -- -45.0
-			angularConstraintMax = 25.0, -- 15.0
-		},
-		-- ChildRotationBodyData
-		["C88A1D86-914B-4105-AE00-05EA2A82E870"] = {
-			angularMomentumMultiplier = 300.0, -- 750.0 (Soflam horizontal speed)
-			angularConstraintMin = 0.0, -- 0.0
-			angularConstraintMax = 0.0, -- 0.0
-		},
-	},
-}
-
--- -------
-
-MOD.Yoga_M1128_Stryker = {
-	-- Vehicles\Land vehicles\Heavy Atack Vehicles\M1128-Stryker US\M1128-Stryker.txt
-	["3EE37540-9833-11E1-A26B-A2AC6EC60B20"] = {
-		-- ChildRotationBodyData
-		["EE987399-5F7F-4E78-A3DD-00C2C1A98D45"] = {
-			angularMomentumMultiplier = 120.0, -- 120.0 (Main cannon horizontal movement speed)
-			angularConstraintMin = 0.0, -- 0.0
-			angularConstraintMax = 0.0, -- 0.0
-		},
-		-- ChildRotationBodyData
-		["E7FAA924-186C-41CA-AD84-1D3803A28F45"] = {
-			angularMomentumMultiplier = 120.0, -- 120.0 (Main cannon vertical moevement speed)
-			angularConstraintMin = -20.0, -- -20.0 (For some dumb reason this is not working)
-			angularConstraintMax = 4.0, -- 4.0 (For some dumb reason this is not working)
-		},
-		-- ChildRotationBodyData
-		["927E1722-E3EB-4FB5-B1C1-C6C2478014FB"] = {
-			angularMomentumMultiplier = 120.0, -- 120.0
-			angularConstraintMin = -60.0, -- -20.0
-			angularConstraintMax = 20.0, -- 4.0
-		},
-		--
-		-- ChildRotationBodyData
-		["64C79E94-DAD0-4E71-9BE9-C1024FDFE5EE"] = {
-			angularMomentumMultiplier = 150.0, -- 500.0
-			angularConstraintMin = -65.0, -- -65.0
-			angularConstraintMax = 65.0, -- 65.0
-		},
-		-- ChildRotationBodyData
-		["61EE865D-62BD-41CC-BEC0-F376D156D990"] = {
-			angularMomentumMultiplier = 150.0, -- 500.0
-			angularConstraintMin = -65.0, -- -65.0
-			angularConstraintMax = 65.0, -- 65.0
-		},
-		-- ChildRotationBodyData
-		["39D0CFCB-259D-4D32-BC00-80B271CD4454"] = {
-			angularMomentumMultiplier = 150.0, -- 500.0
-			angularConstraintMin = -35.0, -- -35.0
-			angularConstraintMax = 35.0, -- 35.0
-		},
-		-- ChildRotationBodyData
-		["90F00329-163B-41C5-8CA8-6A3022327083"] = {
-			angularMomentumMultiplier = 150.0, -- 500.0
-			angularConstraintMin = -35.0, -- -35.0
-			angularConstraintMax = 35.0, -- 35.0
-		},
-	},
-}
-
--- -------
-
-MOD.Yoga_2S25_SPRUT_SD = {
-	-- Vehicles\Land vehicles\Heavy Atack Vehicles\2S25-SPRUT-SD RU\2S25_SPRUT-SD.txt
-	["A069F34C-3AE9-4030-8808-29882A555FA1"] = {
-		-- ChildRotationBodyData
-		["5D33D1C9-69E3-4D38-B8B4-34C851D13908"] = {
-			angularMomentumMultiplier = 120.0, -- 120.0 (Main cannon horizontal movement speed)
-			angularConstraintMin = 0.0, -- 0.0
-			angularConstraintMax = 0.0, -- 0.0
-		},
-		-- ChildRotationBodyData
-		["4C2DFDB8-068C-4F18-92E8-96E08102B1A1"] = {
-			angularMomentumMultiplier = 120.0, -- 120.0 (Main cannon vertical movement speed)
-			angularConstraintMin = -20.0, -- -20.0 (For some dumb reason this is not working)
-			angularConstraintMax = 4.0, -- 4.0 (For some dumb reason this is not working)
-		},
-		--
-		-- ChildRotationBodyData
-		["C361C23B-19FA-4FC8-B6A0-58C9EF43F327"] = {
-			angularMomentumMultiplier = 150.0, -- 500.0
-			angularConstraintMin = -65.0, -- -65.0
-			angularConstraintMax = 65.0, -- 65.0
-		},
-		-- ChildRotationBodyData
-		["3A6A0310-5FC4-4C29-9D6C-F53CDC6C91AA"] = {
-			angularMomentumMultiplier = 150.0, -- 500.0
-			angularConstraintMin = -65.0, -- -65.0
-			angularConstraintMax = 65.0, -- 65.0
-		},
-		-- ChildRotationBodyData
-		["D3C5F35D-EFBF-4667-8A9A-AEC8E1CE2326"] = {
-			angularMomentumMultiplier = 150.0, -- 500.0
-			angularConstraintMin = -65.0, -- -65.0
-			angularConstraintMax = 65.0, -- 65.0
-		},
-		-- ChildRotationBodyData
-		["C3A94D74-209E-4FA2-881D-A908E87F1174"] = {
-			angularMomentumMultiplier = 150.0, -- 500.0
-			angularConstraintMin = -65.0, -- -65.0
-			angularConstraintMax = 65.0, -- 65.0
-		},
-		-- ChildRotationBodyData
-		["9D8FD147-B3A2-4FCD-A5BE-FCE94C9B58C7"] = {
-			angularMomentumMultiplier = 150.0, -- 500.0
-			angularConstraintMin = -35.0, -- -35.0
-			angularConstraintMax = 35.0, -- 35.0
-		},
-		-- ChildRotationBodyData
-		["028E6877-90B0-4E41-9C07-4620C9EB57FD"] = {
-			angularMomentumMultiplier = 150.0, -- 500.0
-			angularConstraintMin = -35.0, -- -35.0
-			angularConstraintMax = 35.0, -- 35.0
-		},
-		-- ChildRotationBodyData
-		["8D8DEBEB-4EB4-42A8-B307-A8614A1B8AA5"] = {
-			angularMomentumMultiplier = 150.0, -- 500.0
-			angularConstraintMin = -35.0, -- -35.0
-			angularConstraintMax = 35.0, -- 35.0
-		},
-		-- ChildRotationBodyData
-		["F5D2BFC0-3F19-4F7D-BD54-4A5233F703AB"] = {
-			angularMomentumMultiplier = 150.0, -- 500.0
-			angularConstraintMin = -35.0, -- -35.0
-			angularConstraintMax = 35.0, -- 35.0
-		},
-	},
-}
-
--- -------
-
 --[[
-At here, all yoga tweaks are working as it should be
+Gadgets with yoga patch
 ]]
 
 MOD.Yoga_M224_Mortar = {
@@ -320,6 +108,10 @@ MOD.Yoga_SOFLAM = {
 
 -- -------
 
+--[[
+Small land transport vehicles with yoga patch
+]]
+
 MOD.Yoga_GrowlerITV = {
 	-- Vehicles\Land vehicles\US GrowlerITV\GrowlerITV.txt
 	["CF5166FD-6B60-11E0-8ACE-C75FA07B1C42"] = {
@@ -343,6 +135,372 @@ MOD.Yoga_VDV_Buggy = {
 			angularConstraintMin = -50.0, -- -20.0 (up)
 			angularConstraintMax = 25.0, -- 20.0 (down)
 		}
+	},
+}
+
+-- -------
+MOD.Yoga_DPV = {
+	-- Vehicles\Land vehicles\DPV\DPV.txt
+	["6F91A4CF-344D-11E0-930F-E8BE623140CB"] = {
+		-- ChildRotationBodyData
+		["00B3C3BC-38F2-4764-8882-BE151342461B"] = {
+			angularMomentumMultiplier = 250.0, -- 250 (Horizontal speed)
+			angularConstraintMin = -120.0, -- -45.0
+			angularConstraintMax = 120.0, -- 45.0
+		},
+		-- ChildRotationBodyData
+		["B2C8B7C8-DDA4-4A81-B6D2-B42F5FB971E0"] = {
+			angularMomentumMultiplier = 150.0, -- 150.0 (Vertical speed)
+			angularConstraintMin = -45.0, -- -20.0
+			angularConstraintMax = 20.0, -- 15.0
+		},
+	},
+}
+
+-- -------
+
+--[[
+Water vehicles with yoga patch
+]]
+
+MOD.Yoga_AAV_7A1 = {
+	-- Vehicles\Water\AAV-7A1\AAV-7A1.txt
+	["F0530CEB-5F63-11E0-858A-FC3FD696384C"] = {
+		-- ChildRotationBodyData
+		["5590D315-434D-44FB-A6A3-23BA1B14ACC9"] = {
+			angularMomentumMultiplier = 500.0, -- 750.0 (vertikal speed)
+			angularConstraintMin = -60.0, -- -25.0
+			angularConstraintMax = 25.0, -- 15.0
+		},
+		-- ChildRotationBodyData
+		["C48A231B-5E3D-48DC-BD50-51A7D68F888F"] = {
+			angularMomentumMultiplier = 500.0, -- 750.0 (Horzontal speed)
+			angularConstraintMin = 0.0, -- 0.0
+			angularConstraintMax = 0.0, -- 0.0
+		},
+
+	},
+}
+
+-- -------
+
+MOD.Yoga_RHIB1 = {
+	-- Vehicles\Other stuff\RHIB\RHIB.txt
+	["0991DC0A-4681-11E0-AB52-CF61A9ADB6F1"] = {
+		-- ChildRotationBodyData
+		["6967D035-91CA-4571-BD4D-5635DB9054F5"] = {
+			angularMomentumMultiplier = 100.0, -- 125.0 (Gunner vertical movement)
+			angularConstraintMin = -60.0, -- -20.0
+			angularConstraintMax = 40.0, -- 20.0
+		},
+		-- ChildRotationBodyData
+		["82AB3AFA-66D4-4553-AE33-8F67D1E2F51B"] = {
+			angularMomentumMultiplier = 100.0, -- 125.0 (Gunner horizontal movement)
+			angularConstraintMin = -170.0, -- -120.0
+			angularConstraintMax = 170.0, -- 120.0
+		},
+	},
+}
+
+-- -------
+
+MOD.Yoga_RHIB2 = {
+	-- Vehicles\Other stuff\RHIB\RHIB_XP3.txt
+	["C0C2582E-82ED-4176-9F0A-61B5748CA3CD"] = {
+		-- ChildRotationBodyData
+		["17EBAF45-D021-4FCE-97A7-1A6E893D8DB2"] = {
+			angularMomentumMultiplier = 100.0, -- 125.0 (Gunner vertical movement)
+			angularConstraintMin = -60.0, -- -20.0
+			angularConstraintMax = 40.0, -- 20.0
+		},
+		-- ChildRotationBodyData
+		["2BF733F8-77AB-405C-816F-8D63DB9B38AF"] = {
+			angularMomentumMultiplier = 100.0, -- 125.0 (Gunner horizontal movement)
+			angularConstraintMin = -170.0, -- -120.0
+			angularConstraintMax = 170.0, -- 120.0
+		},
+	},
+}
+
+-- -------
+
+--[[
+Air vehicles with yoga patch
+]]
+
+MOD.Yoga_AC130 = {
+	-- Vehicles\Airplanes\ac130\AC130.txt
+	["DE5A1D34-981C-11E1-B304-EDC7D93268C6"] = {
+		-- ChildRotationBodyData
+		["508BFC18-0126-4E7E-ADF4-DD72856529AD"] = {
+			angularMomentumMultiplier = 150.0, -- 250.0 (F2: Railgun horizontal movement speed)
+			angularConstraintMin = 0.0, -- 0.0 (Horizontal movement)
+			angularConstraintMax = 175.0, -- 175.0
+		},
+		-- ChildRotationBodyData
+		["401660DE-97BF-4AEA-865D-F51C0B83DB1A"] = {
+			angularMomentumMultiplier = 400.0, -- 500.0 (F2: Railgun vertical movement speed)
+			angularConstraintMin = -85.0, -- -85.0
+			angularConstraintMax = 50.0, -- 10.0 (Down movement)
+		},
+		-- ChildRotationBodyData
+		["B0CEA4E2-4D1D-4CE2-8966-8FE29BAC5CD2"] = {
+			angularMomentumMultiplier = 150.0, -- 250.0 (F3: Railgun horizontal movement speed)
+			angularConstraintMin = 0.0, -- 0.0 (Horizontal movement)
+			angularConstraintMax = 175.0, -- 175.0
+		},
+		-- ChildRotationBodyData
+		["CD1206A0-F038-4D7C-8378-8AC221B171DD"] = {
+			angularMomentumMultiplier = 400.0, -- 500.0 (F3: Railgun vertical movement speed)
+			angularConstraintMin = -89.0, -- -89.0
+			angularConstraintMax = 50.0, -- 10.0 (Down movement)
+		},
+		--
+		--
+		-- ChildRotationBodyData
+		["35F3284C-6A03-480D-8392-9DDB36FA7F9F"] = {
+			angularMomentumMultiplier = 600.0, -- 750.0 (F2: Licht cannon horizontal movement speed)
+			angularConstraintMin = -88.0, -- -60.0 (Right movement)
+			angularConstraintMax = 65.0, -- 55.0 (Left movement)
+		},
+		-- ChildRotationBodyData
+		["817B4B21-8CAE-4EBD-ACF0-77D1ED7E481F"] = {
+			angularMomentumMultiplier = 600.0, -- 750.0 (F2: Licht cannon vertical movement speed)
+			angularConstraintMin = -28.0, -- -28.0 (up movement / do not tweak xD)
+			angularConstraintMax = 80.0, -- 40.0 (Down movement)
+		},
+		--
+		--
+		-- ChildRotationBodyData
+		["D4493B50-D876-4EA2-8973-AC4B7348DE9D"] = {
+			angularMomentumMultiplier = 500.0, -- 750.0 (F3: heavy cannon horizontal movement speed)
+			angularConstraintMin = -85.0, -- -55.0 (Right movement)
+			angularConstraintMax = 50.0, -- 50.0 (Left movement)
+		},
+		-- ChildRotationBodyData
+		["D2C031EA-5DC8-40FE-8BE6-8A1EC6A119FE"] = {
+			angularMomentumMultiplier = 500.0, -- 750.0 (F3: heavy cannon vertical movement speed)
+			angularConstraintMin = -20.0, -- -20.0 (up movement / do not tweak xD)
+			angularConstraintMax = 80.0, -- 40.0 (Down movement)
+		},
+	},
+}
+
+-- -------
+
+MOD.Yoga_Venom = {
+	-- Vehicles\Choppers\Venom_Recon_US\Venom.txt
+	["97945D87-011D-11E0-B97C-FC495C335A52"] = {
+		-- ChildRotationBodyData
+		["17F7C615-2AE2-4CAC-8F0E-F5029C4E6C90"] = {
+			angularMomentumMultiplier = 105.0, -- 125 (Horizontal speed)
+			angularConstraintMin = -95.0, -- -80.0
+			angularConstraintMax = 95.0, -- 80.0
+		},
+		-- ChildRotationBodyData
+		["A4ABE229-E1D8-48B7-A8A0-01BE05143D1B"] = {
+			angularMomentumMultiplier = 130.0, -- 150.0 (Vertical speed)
+			angularConstraintMin = -60.0, -- -40.0
+			angularConstraintMax = 60.0, -- 45.0
+		},
+	},
+}
+
+-- -------
+
+MOD.Yoga_KA60_Kasatka = {
+	-- Vehicles\Choppers\KA-60_Kasatka_Recon_RU\KA-60_Kasatka.txt
+	["2C5892FC-37CB-4A4E-92E2-2DD7BAF08A5C"] = {
+		-- ChildRotationBodyData
+		["45FDF168-AB1C-451B-94E2-11E967D86E22"] = {
+			angularMomentumMultiplier = 105.0, -- 125 (Horizontal speed)
+			angularConstraintMin = -95.0, -- -80.0
+			angularConstraintMax = 95.0, -- 80.0
+		},
+		-- ChildRotationBodyData
+		["3AF4AB5B-586A-46C0-8022-7F18410B6641"] = {
+			angularMomentumMultiplier = 105.0, -- 125.0 (Vertical speed)
+			angularConstraintMin = -60.0, -- -40.0
+			angularConstraintMax = 60.0, -- 45.0
+		},
+	},
+}
+
+-- -------
+MOD.Yoga_AH1Z = {
+	-- Vehicles\Choppers\AH1Z_Atack_US\AH1Z.txt
+	["643135EA-6CA7-11DF-B6FA-F715AA601362"] = {
+		-- ChildRotationBodyData
+		["4D699A8C-A835-4267-B3E1-289AC12556BF"] = {
+			angularMomentumMultiplier = 600.0, -- 750.0 (Gunner horizontal movement speed)
+			angularConstraintMin = -135.0, -- -120.0
+			angularConstraintMax = 135.0, -- 120.0
+		},
+		-- ChildRotationBodyData
+		["2B56A38A-A4F5-499C-960D-C22FB35B119D"] = {
+			angularMomentumMultiplier = 600.0, -- 750.0 (Gunner vertical movement speed)
+			angularConstraintMin = -20.0, -- -15.0
+			angularConstraintMax = 80.0, -- 60.0
+		},
+		-- ChildRotationBodyData
+		["758E3DE0-1726-4383-B7DA-D575013B5424"] = {
+			angularMomentumMultiplier = 150.0, -- 150.0
+			angularConstraintMin = 0.0, -- 0.0
+			angularConstraintMax = 0.0, -- 0.0
+		},
+	},
+}
+
+-- -------
+
+MOD.Yoga_Mi28 = {
+	-- Vehicles\Choppers\Mi28_Atack_RU\Mi28.txt
+	["89BE53B6-2FF4-11DE-8C23-DAB1D69416DE"] = {
+		-- ChildRotationBodyData
+		["89BEA251-2FF4-11DE-8C23-DAB1D69416DE"] = {
+			angularMomentumMultiplier = 600.0, -- 750.0 (Gunner horizontal movement speed)
+			angularConstraintMin = -135.0, -- -120.0
+			angularConstraintMax = 135.0, -- 120.0
+		},
+		-- ChildRotationBodyData
+		["89BEA252-2FF4-11DE-8C23-DAB1D69416DE"] = {
+			angularMomentumMultiplier = 600.0, -- 750.0 (Gunner vertical movement speed)
+			angularConstraintMin = -20.0, -- -15.0
+			angularConstraintMax = 80.0, -- 60.0
+		},
+	},
+}
+
+-- -------
+
+MOD.Yoga_Z_11w = {
+	-- Vehicles\Choppers\Z11W_Light_Atack_RU\Z-11w.txt
+	["D78088E5-38B7-11DE-BF1C-984D9AEE762C"] = {
+		-- ChildRotationBodyData
+		["672AD3FB-9411-4EB2-BC48-02B3074D379C"] = {
+			angularMomentumMultiplier = 600.0, -- 750.0 (Laserpainter horizontal movement speed)
+			angularConstraintMin = -135.0, -- -120.0
+			angularConstraintMax = 135.0, -- 120.0
+		},
+		-- ChildRotationBodyData
+		["4191B011-2805-48C2-90D8-D98F79FFBF15"] = {
+			angularMomentumMultiplier = 600.0, -- 750.0 (Laserpainter vertical movement speed)
+			angularConstraintMin = -25.0, -- -20.0
+			angularConstraintMax = 135.0, -- 120.0
+		},
+	},
+}
+
+-- -------
+
+MOD.Yoga_AH6_Littlebird = {
+	-- Vehicles\Choppers\AH6_Light_Atack_US\AH6_Littlebird.txt
+	["FD8AB747-FF4D-11DD-A7B1-F7C6DEEC9D32"] = {
+		-- ChildRotationBodyData
+		["1FEA41C2-2921-4EBD-8776-A4B5613AD64D"] = {
+			angularMomentumMultiplier = 600.0, -- 750.0 (Laserpainter horizontal movement speed)
+			angularConstraintMin = -135.0, -- -120.0
+			angularConstraintMax = 135.0, -- 120.0
+		},
+		["CA6BC67A-6D98-464D-9361-585D14F7DDC5"] = {
+			angularMomentumMultiplier = 600.0, -- 750.0 (Laserpainter vertical movement speed)
+			angularConstraintMin = -25.0, -- -20.0
+			angularConstraintMax = 135.0, -- 120.0
+		},
+		-- ChildRotationBodyData
+		["626FC438-22CC-4F94-842D-02862D4BB7A0"] = {
+			angularMomentumMultiplier = 200.0, -- 200.0
+			angularConstraintMin = 0.0, -- 0.0
+			angularConstraintMax = 0.0, -- 0.0
+		},
+	},
+}
+
+-- -------
+
+--[[
+Light atack vehicles with yoga patch
+]]
+
+MOD.Yoga_VanModified = {
+	-- Vehicles\Other stuff\XP4\VanModified\VanModified.txt
+	["193D1786-EC47-11E1-891F-82DA7A0DD2F4"] = {
+		-- ChildRotationBodyData
+		["6A534A7C-3391-4438-9F2C-A3DD1E20CEF4"] = {
+			angularMomentumMultiplier = 600.0, -- 750.0 (Rhino: Main gun horizontal movement speed)
+			angularConstraintMin = 0.0, -- 0.0
+			angularConstraintMax = 0.0, -- 0.0
+		},
+		-- ChildRotationBodyData
+		["82DA2D4C-AD3A-45DD-8A0D-7923EE5D1A91"] = {
+			angularMomentumMultiplier = 600.0, -- 750.0 (Rhino: Main gun vertical movement speed)
+			angularConstraintMin = -60.0, -- -45.0
+			angularConstraintMax = 30.0, -- 25.0
+		},
+	},
+}
+
+-- -------
+
+MOD.Yoga_HumveeModified = {
+	-- Vehicles\Other stuff\XP4\HumveeModified\HumveeModified.txt
+	["98D05D7F-DFD7-11E1-BFA9-DC780719E49F"] = {
+		-- ChildRotationBodyData
+		["E4154EE9-45DB-42FE-B09B-3C7EC529456F"] = {
+			angularMomentumMultiplier = 100.0, -- 125.0 (Phoenix: Gunner-1 Horizontal movement speed)
+			angularConstraintMin = 0.0, -- 0.0
+			angularConstraintMax = 0.0, -- 0.0
+		},
+		-- ChildRotationBodyData
+		["09A71073-C0EE-4267-A407-2F995D232D6F"] = {
+			angularMomentumMultiplier = 100.0, -- 125.0 (Phoenix: Gunner-1 vertical movement speed)
+			angularConstraintMin = -55.0, -- -20.0
+			angularConstraintMax = 30.0, -- 20.0
+		},
+		-- ChildRotationBodyData
+		["7D862D0D-3615-4881-8EDF-F4D0CCB57258"] = {
+			angularMomentumMultiplier = 100.0, -- 125.0 (Phoenix: Gunner-2 Horizontal movement speed)
+			angularConstraintMin = -130.0, -- -90.0
+			angularConstraintMax = 130.0, -- 90.0
+		},
+		-- ChildRotationBodyData
+		["636D9EBC-53AE-4D94-B2E6-4D593231EF9B"] = {
+			angularMomentumMultiplier = 110.0, -- 150.0 (Phoenix: Gunner-2 vertical movement speed)
+			angularConstraintMin = -55.0, -- -45.0
+			angularConstraintMax = 25.0, -- 17.0
+		},
+	},
+}
+
+-- -------
+
+MOD.Yoga_VodnikModified_V2 = {
+	-- Vehicles\Other stuff\XP4\VodnikModified\VodnikModified_V2.txt
+	["4D4A21FE-F1C4-11E1-AAFE-89CDE5F1BCBA"] = {
+		-- ChildRotationBodyData
+		["87517979-11A0-45CA-ACA1-F0E97F84C6B4"] = {
+			angularMomentumMultiplier = 100.0, -- 125.0 (Bursak: Gunner-2 Horzontal movement speed)
+			angularConstraintMin = 0.0, -- 0.0
+			angularConstraintMax = 0.0, -- 0.0
+		},
+		-- ChildRotationBodyData
+		["CED328F4-C540-4F07-B6FC-B0B9288DB5F5"] = {
+			angularMomentumMultiplier = 100.0, -- 125.0 (Bursak: Gunner-2 vertical movement speed)
+			angularConstraintMin = -60.0, -- -20.0
+			angularConstraintMax = 30.0, -- 20.0
+		},
+		-- ChildRotationBodyData
+		["C962D8BB-52B3-4ADA-84CC-E6B4A0E898F5"] = {
+			angularMomentumMultiplier = 100.0, -- 125.0 (Bursak: Gunner-1 Horzontal movement speed)
+			angularConstraintMin = -120.0, -- -80.0
+			angularConstraintMax = 120.0, -- 80.0
+		},
+		-- ChildRotationBodyData
+		["6E804DEE-378D-4F73-B59F-37C4663E2B54"] = {
+			angularMomentumMultiplier = 100.0, -- 150.0 (Bursak: Gunner-1 vertical movement speed)
+			angularConstraintMin = -60.0, -- -40.0
+			angularConstraintMax = 30.0, -- 22.0
+		},
 	},
 }
 
@@ -521,126 +679,6 @@ MOD.Yoga_HumveeArmored = {
 
 -- -------
 
-MOD.Yoga_RHIB1 = {
-	-- Vehicles\Other stuff\RHIB\RHIB.txt
-	["0991DC0A-4681-11E0-AB52-CF61A9ADB6F1"] = {
-		-- ChildRotationBodyData
-		["6967D035-91CA-4571-BD4D-5635DB9054F5"] = {
-			angularMomentumMultiplier = 100.0, -- 125.0 (Gunner vertical movement)
-			angularConstraintMin = -60.0, -- -20.0
-			angularConstraintMax = 40.0, -- 20.0
-		},
-		-- ChildRotationBodyData
-		["82AB3AFA-66D4-4553-AE33-8F67D1E2F51B"] = {
-			angularMomentumMultiplier = 100.0, -- 125.0 (Gunner horizontal movement)
-			angularConstraintMin = -170.0, -- -120.0
-			angularConstraintMax = 170.0, -- 120.0
-		},
-	},
-}
-
--- -------
-
-MOD.Yoga_RHIB2 = {
-	-- Vehicles\Other stuff\RHIB\RHIB_XP3.txt
-	["C0C2582E-82ED-4176-9F0A-61B5748CA3CD"] = {
-		-- ChildRotationBodyData
-		["17EBAF45-D021-4FCE-97A7-1A6E893D8DB2"] = {
-			angularMomentumMultiplier = 100.0, -- 125.0 (Gunner vertical movement)
-			angularConstraintMin = -60.0, -- -20.0
-			angularConstraintMax = 40.0, -- 20.0
-		},
-		-- ChildRotationBodyData
-		["2BF733F8-77AB-405C-816F-8D63DB9B38AF"] = {
-			angularMomentumMultiplier = 100.0, -- 125.0 (Gunner horizontal movement)
-			angularConstraintMin = -170.0, -- -120.0
-			angularConstraintMax = 170.0, -- 120.0
-		},
-	},
-}
-
--- -------
-
-MOD.Yoga_AAV_7A1 = {
-	-- Vehicles\Water\AAV-7A1\AAV-7A1.txt
-	["F0530CEB-5F63-11E0-858A-FC3FD696384C"] = {
-		-- ChildRotationBodyData
-		["5590D315-434D-44FB-A6A3-23BA1B14ACC9"] = {
-			angularMomentumMultiplier = 500.0, -- 750.0 (vertikal speed)
-			angularConstraintMin = -60.0, -- -25.0
-			angularConstraintMax = 25.0, -- 15.0
-		},
-		-- ChildRotationBodyData
-		["C48A231B-5E3D-48DC-BD50-51A7D68F888F"] = {
-			angularMomentumMultiplier = 500.0, -- 750.0 (Horzontal speed)
-			angularConstraintMin = 0.0, -- 0.0
-			angularConstraintMax = 0.0, -- 0.0
-		},
-
-	},
-}
-
--- -------
-
-MOD.Yoga_Venom = {
-	-- Vehicles\Choppers\Venom_Recon_US\Venom.txt
-	["97945D87-011D-11E0-B97C-FC495C335A52"] = {
-		-- ChildRotationBodyData
-		["17F7C615-2AE2-4CAC-8F0E-F5029C4E6C90"] = {
-			angularMomentumMultiplier = 105.0, -- 125 (Horizontal speed)
-			angularConstraintMin = -95.0, -- -80.0
-			angularConstraintMax = 95.0, -- 80.0
-		},
-		-- ChildRotationBodyData
-		["A4ABE229-E1D8-48B7-A8A0-01BE05143D1B"] = {
-			angularMomentumMultiplier = 130.0, -- 150.0 (Vertical speed)
-			angularConstraintMin = -60.0, -- -40.0
-			angularConstraintMax = 60.0, -- 45.0
-		},
-	},
-}
-
--- -------
-
-MOD.Yoga_KA60_Kasatka = {
-	-- Vehicles\Choppers\KA-60_Kasatka_Recon_RU\KA-60_Kasatka.txt
-	["2C5892FC-37CB-4A4E-92E2-2DD7BAF08A5C"] = {
-		-- ChildRotationBodyData
-		["45FDF168-AB1C-451B-94E2-11E967D86E22"] = {
-			angularMomentumMultiplier = 105.0, -- 125 (Horizontal speed)
-			angularConstraintMin = -95.0, -- -80.0
-			angularConstraintMax = 95.0, -- 80.0
-		},
-		-- ChildRotationBodyData
-		["3AF4AB5B-586A-46C0-8022-7F18410B6641"] = {
-			angularMomentumMultiplier = 105.0, -- 125.0 (Vertical speed)
-			angularConstraintMin = -60.0, -- -40.0
-			angularConstraintMax = 60.0, -- 45.0
-		},
-	},
-}
-
--- -------
-
-MOD.Yoga_DPV = {
-	-- Vehicles\Land vehicles\DPV\DPV.txt
-	["6F91A4CF-344D-11E0-930F-E8BE623140CB"] = {
-		-- ChildRotationBodyData
-		["00B3C3BC-38F2-4764-8882-BE151342461B"] = {
-			angularMomentumMultiplier = 250.0, -- 250 (Horizontal speed)
-			angularConstraintMin = -120.0, -- -45.0
-			angularConstraintMax = 120.0, -- 45.0
-		},
-		-- ChildRotationBodyData
-		["B2C8B7C8-DDA4-4A81-B6D2-B42F5FB971E0"] = {
-			angularMomentumMultiplier = 150.0, -- 150.0 (Vertical speed)
-			angularConstraintMin = -45.0, -- -20.0
-			angularConstraintMax = 20.0, -- 15.0
-		},
-	},
-}
-
--- -------
 
 MOD.Yoga_BTR90 = {
 	-- Vehicles\Land vehicles\Light Atack Vehicles\BTR-90\BTR90.txt
@@ -983,149 +1021,224 @@ Disabled, unknown weapoon configuration
 
 -- -------
 
-MOD.Yoga_VanModified = {
-	-- Vehicles\Other stuff\XP4\VanModified\VanModified.txt
-	["193D1786-EC47-11E1-891F-82DA7A0DD2F4"] = {
+--[[
+Heavy atack vehicles with yoga patch
+]]
+
+--[[
+For some reason the main cannon refuse to go to the yoga class on these vehicles
+]]
+
+MOD.Yoga_M1Abrams = {
+	-- Vehicles\Land vehicles\Heavy Atack Vehicles\M1A2 Abraham US\M1Abrams.txt
+	["B069BA89-EECF-11DD-8117-9421284A74E5"] = {
 		-- ChildRotationBodyData
-		["6A534A7C-3391-4438-9F2C-A3DD1E20CEF4"] = {
-			angularMomentumMultiplier = 600.0, -- 750.0 (Rhino: Main gun horizontal movement speed)
+		["B06A091B-EECF-11DD-8117-9421284A74E5"] = {
+			angularMomentumMultiplier = 90.0, -- 120.0 (Main cannon horizontal speed)
 			angularConstraintMin = 0.0, -- 0.0
 			angularConstraintMax = 0.0, -- 0.0
 		},
 		-- ChildRotationBodyData
-		["82DA2D4C-AD3A-45DD-8A0D-7923EE5D1A91"] = {
-			angularMomentumMultiplier = 600.0, -- 750.0 (Rhino: Main gun vertical movement speed)
-			angularConstraintMin = -60.0, -- -45.0
-			angularConstraintMax = 30.0, -- 25.0
+		["B06A091C-EECF-11DD-8117-9421284A74E5"] = {
+			angularMomentumMultiplier = 90.0, -- 120.0 (Main cannon vertical speed)
+			angularConstraintMin = -80.0, -- -20.0 (For some dumb reason this is not working)
+			angularConstraintMax = 30.0, -- 0.0 (For some dumb reason this is not working)
+		},
+		--
+		-- ChildRotationBodyData
+		["B06A092D-EECF-11DD-8117-9421284A74E5"] = {
+			angularMomentumMultiplier = 300.0, -- 750.0 (Gunner vertical speed)
+			angularConstraintMin = -75.0, -- -45.0
+			angularConstraintMax = 25.0, -- 15.0
+		},
+		-- ChildRotationBodyData
+		["B06A092B-EECF-11DD-8117-9421284A74E5"] = {
+			angularMomentumMultiplier = 300.0, -- 750.0 (Gunner horizontal speed)
+			angularConstraintMin = 0.0, -- 0.0
+			angularConstraintMax = 0.0, -- 0.0
+		},
+		--
+		-- ChildRotationBodyData (vertical movement speed)
+		["F93BA01C-E7F6-49F4-B054-22FCB2ACB552"] = {
+			angularMomentumMultiplier = 300.0, -- 750.0 (Soflam vertical speed)
+			angularConstraintMin = -75.0, -- -45.0
+			angularConstraintMax = 25.0, -- 15.0
+		},
+		-- ChildRotationBodyData
+		["A0F1EBB8-0BE7-4A62-9C5B-3B5D09B4D2B0"] = {
+			angularMomentumMultiplier = 300.0, -- 750.0 (Soflam horizontal speed)
+			angularConstraintMin = 0.0, -- 0.0
+			angularConstraintMax = 0.0, -- 0.0
+		}
+	},
+}
+
+-- -------
+
+MOD.Yoga_T90 = {
+	-- Vehicles\Land vehicles\Heavy Atack Vehicles\T90 RU\T90.txt
+	["60106974-DD7D-11DD-A030-B04E425BA11E"] = {
+		-- ChildRotationBodyData
+		["7A94817C-DD7D-11DD-A030-B04E425BA11E"] = {
+			angularMomentumMultiplier = 90.0, -- 120.0 (Main gun vertical speed)
+			angularConstraintMin = -60.0, -- -20.0 (For some dumb reason this is not working)
+			angularConstraintMax = 25.0, -- 4.0 (For some dumb reason this is not working)
+		},
+		-- ChildRotationBodyData
+		["7A948177-DD7D-11DD-A030-B04E425BA11E"] = {
+			angularMomentumMultiplier = 90.0, -- 120.0 (Main gun horizontal speed)
+			angularConstraintMin = 0.0, -- 0.0
+			angularConstraintMax = 0.0, -- 0.0
+		},
+		--
+		-- ChildRotationBodyData
+		["7683F348-7AC1-4D5E-9555-531B3B31CD2B"] = {
+			angularMomentumMultiplier = 300.0, -- 750.0 (Gunner vertical speed)
+			angularConstraintMin = -75.0, -- -45.0
+			angularConstraintMax = 25.0, -- 15.0
+		},
+		-- ChildRotationBodyData
+		["8B0373EB-9477-469E-AB5D-8DC1E5BEC93D"] = {
+			angularMomentumMultiplier = 300.0, -- 750.0 (Gunner horizontal speed)
+			angularConstraintMin = 0.0, -- 0.0
+			angularConstraintMax = 0.0, -- 0.0
+		},
+		--
+		-- ChildRotationBodyData (vertical movement speed)
+		["DE847392-811D-4C1C-BEE0-1E16C2FE1AE2"] = {
+			angularMomentumMultiplier = 300.0, -- 750.0 (Soflam vertical speed)
+			angularConstraintMin = -75.0, -- -45.0
+			angularConstraintMax = 25.0, -- 15.0
+		},
+		-- ChildRotationBodyData
+		["C88A1D86-914B-4105-AE00-05EA2A82E870"] = {
+			angularMomentumMultiplier = 300.0, -- 750.0 (Soflam horizontal speed)
+			angularConstraintMin = 0.0, -- 0.0
+			angularConstraintMax = 0.0, -- 0.0
 		},
 	},
 }
 
 -- -------
 
-MOD.Yoga_HumveeModified = {
-	-- Vehicles\Other stuff\XP4\HumveeModified\HumveeModified.txt
-	["98D05D7F-DFD7-11E1-BFA9-DC780719E49F"] = {
+MOD.Yoga_M1128_Stryker = {
+	-- Vehicles\Land vehicles\Heavy Atack Vehicles\M1128-Stryker US\M1128-Stryker.txt
+	["3EE37540-9833-11E1-A26B-A2AC6EC60B20"] = {
 		-- ChildRotationBodyData
-		["E4154EE9-45DB-42FE-B09B-3C7EC529456F"] = {
-			angularMomentumMultiplier = 100.0, -- 125.0 (Phoenix: Gunner-1 Horizontal movement speed)
+		["EE987399-5F7F-4E78-A3DD-00C2C1A98D45"] = {
+			angularMomentumMultiplier = 120.0, -- 120.0 (Main cannon horizontal movement speed)
 			angularConstraintMin = 0.0, -- 0.0
 			angularConstraintMax = 0.0, -- 0.0
 		},
 		-- ChildRotationBodyData
-		["09A71073-C0EE-4267-A407-2F995D232D6F"] = {
-			angularMomentumMultiplier = 100.0, -- 125.0 (Phoenix: Gunner-1 vertical movement speed)
-			angularConstraintMin = -55.0, -- -20.0
-			angularConstraintMax = 30.0, -- 20.0
+		["E7FAA924-186C-41CA-AD84-1D3803A28F45"] = {
+			angularMomentumMultiplier = 120.0, -- 120.0 (Main cannon vertical moevement speed)
+			angularConstraintMin = -20.0, -- -20.0 (For some dumb reason this is not working)
+			angularConstraintMax = 4.0, -- 4.0 (For some dumb reason this is not working)
 		},
 		-- ChildRotationBodyData
-		["7D862D0D-3615-4881-8EDF-F4D0CCB57258"] = {
-			angularMomentumMultiplier = 100.0, -- 125.0 (Phoenix: Gunner-2 Horizontal movement speed)
-			angularConstraintMin = -130.0, -- -90.0
-			angularConstraintMax = 130.0, -- 90.0
-		},
-		-- ChildRotationBodyData
-		["636D9EBC-53AE-4D94-B2E6-4D593231EF9B"] = {
-			angularMomentumMultiplier = 110.0, -- 150.0 (Phoenix: Gunner-2 vertical movement speed)
-			angularConstraintMin = -55.0, -- -45.0
-			angularConstraintMax = 25.0, -- 17.0
-		},
-	},
-}
-
--- -------
-
-MOD.Yoga_VodnikModified_V2 = {
-	-- Vehicles\Other stuff\XP4\VodnikModified\VodnikModified_V2.txt
-	["4D4A21FE-F1C4-11E1-AAFE-89CDE5F1BCBA"] = {
-		-- ChildRotationBodyData
-		["87517979-11A0-45CA-ACA1-F0E97F84C6B4"] = {
-			angularMomentumMultiplier = 100.0, -- 125.0 (Bursak: Gunner-2 Horzontal movement speed)
-			angularConstraintMin = 0.0, -- 0.0
-			angularConstraintMax = 0.0, -- 0.0
-		},
-		-- ChildRotationBodyData
-		["CED328F4-C540-4F07-B6FC-B0B9288DB5F5"] = {
-			angularMomentumMultiplier = 100.0, -- 125.0 (Bursak: Gunner-2 vertical movement speed)
+		["927E1722-E3EB-4FB5-B1C1-C6C2478014FB"] = {
+			angularMomentumMultiplier = 120.0, -- 120.0
 			angularConstraintMin = -60.0, -- -20.0
-			angularConstraintMax = 30.0, -- 20.0
+			angularConstraintMax = 20.0, -- 4.0
+		},
+		--
+		-- ChildRotationBodyData
+		["64C79E94-DAD0-4E71-9BE9-C1024FDFE5EE"] = {
+			angularMomentumMultiplier = 150.0, -- 500.0
+			angularConstraintMin = -65.0, -- -65.0
+			angularConstraintMax = 65.0, -- 65.0
 		},
 		-- ChildRotationBodyData
-		["C962D8BB-52B3-4ADA-84CC-E6B4A0E898F5"] = {
-			angularMomentumMultiplier = 100.0, -- 125.0 (Bursak: Gunner-1 Horzontal movement speed)
-			angularConstraintMin = -120.0, -- -80.0
-			angularConstraintMax = 120.0, -- 80.0
+		["61EE865D-62BD-41CC-BEC0-F376D156D990"] = {
+			angularMomentumMultiplier = 150.0, -- 500.0
+			angularConstraintMin = -65.0, -- -65.0
+			angularConstraintMax = 65.0, -- 65.0
 		},
 		-- ChildRotationBodyData
-		["6E804DEE-378D-4F73-B59F-37C4663E2B54"] = {
-			angularMomentumMultiplier = 100.0, -- 150.0 (Bursak: Gunner-1 vertical movement speed)
-			angularConstraintMin = -60.0, -- -40.0
-			angularConstraintMax = 30.0, -- 22.0
+		["39D0CFCB-259D-4D32-BC00-80B271CD4454"] = {
+			angularMomentumMultiplier = 150.0, -- 500.0
+			angularConstraintMin = -35.0, -- -35.0
+			angularConstraintMax = 35.0, -- 35.0
+		},
+		-- ChildRotationBodyData
+		["90F00329-163B-41C5-8CA8-6A3022327083"] = {
+			angularMomentumMultiplier = 150.0, -- 500.0
+			angularConstraintMin = -35.0, -- -35.0
+			angularConstraintMax = 35.0, -- 35.0
 		},
 	},
 }
 
 -- -------
 
-MOD.Yoga_AC130 = {
-	-- Vehicles\Airplanes\ac130\AC130.txt
-	["DE5A1D34-981C-11E1-B304-EDC7D93268C6"] = {
+MOD.Yoga_2S25_SPRUT_SD = {
+	-- Vehicles\Land vehicles\Heavy Atack Vehicles\2S25-SPRUT-SD RU\2S25_SPRUT-SD.txt
+	["A069F34C-3AE9-4030-8808-29882A555FA1"] = {
 		-- ChildRotationBodyData
-		["508BFC18-0126-4E7E-ADF4-DD72856529AD"] = {
-			angularMomentumMultiplier = 150.0, -- 250.0 (F2: Railgun horizontal movement speed)
-			angularConstraintMin = 0.0, -- 0.0 (Horizontal movement)
-			angularConstraintMax = 175.0, -- 175.0
+		["5D33D1C9-69E3-4D38-B8B4-34C851D13908"] = {
+			angularMomentumMultiplier = 120.0, -- 120.0 (Main cannon horizontal movement speed)
+			angularConstraintMin = 0.0, -- 0.0
+			angularConstraintMax = 0.0, -- 0.0
 		},
 		-- ChildRotationBodyData
-		["401660DE-97BF-4AEA-865D-F51C0B83DB1A"] = {
-			angularMomentumMultiplier = 400.0, -- 500.0 (F2: Railgun vertical movement speed)
-			angularConstraintMin = -85.0, -- -85.0
-			angularConstraintMax = 50.0, -- 10.0 (Down movement)
-		},
-		-- ChildRotationBodyData
-		["B0CEA4E2-4D1D-4CE2-8966-8FE29BAC5CD2"] = {
-			angularMomentumMultiplier = 150.0, -- 250.0 (F3: Railgun horizontal movement speed)
-			angularConstraintMin = 0.0, -- 0.0 (Horizontal movement)
-			angularConstraintMax = 175.0, -- 175.0
-		},
-		-- ChildRotationBodyData
-		["CD1206A0-F038-4D7C-8378-8AC221B171DD"] = {
-			angularMomentumMultiplier = 400.0, -- 500.0 (F3: Railgun vertical movement speed)
-			angularConstraintMin = -89.0, -- -89.0
-			angularConstraintMax = 50.0, -- 10.0 (Down movement)
+		["4C2DFDB8-068C-4F18-92E8-96E08102B1A1"] = {
+			angularMomentumMultiplier = 120.0, -- 120.0 (Main cannon vertical movement speed)
+			angularConstraintMin = -20.0, -- -20.0 (For some dumb reason this is not working)
+			angularConstraintMax = 4.0, -- 4.0 (For some dumb reason this is not working)
 		},
 		--
-		--
 		-- ChildRotationBodyData
-		["35F3284C-6A03-480D-8392-9DDB36FA7F9F"] = {
-			angularMomentumMultiplier = 600.0, -- 750.0 (F2: Licht cannon horizontal movement speed)
-			angularConstraintMin = -88.0, -- -60.0 (Right movement)
-			angularConstraintMax = 65.0, -- 55.0 (Left movement)
+		["C361C23B-19FA-4FC8-B6A0-58C9EF43F327"] = {
+			angularMomentumMultiplier = 150.0, -- 500.0
+			angularConstraintMin = -65.0, -- -65.0
+			angularConstraintMax = 65.0, -- 65.0
 		},
 		-- ChildRotationBodyData
-		["817B4B21-8CAE-4EBD-ACF0-77D1ED7E481F"] = {
-			angularMomentumMultiplier = 600.0, -- 750.0 (F2: Licht cannon vertical movement speed)
-			angularConstraintMin = -28.0, -- -28.0 (up movement / do not tweak xD)
-			angularConstraintMax = 80.0, -- 40.0 (Down movement)
-		},
-		--
-		--
-		-- ChildRotationBodyData
-		["D4493B50-D876-4EA2-8973-AC4B7348DE9D"] = {
-			angularMomentumMultiplier = 500.0, -- 750.0 (F3: heavy cannon horizontal movement speed)
-			angularConstraintMin = -85.0, -- -55.0 (Right movement)
-			angularConstraintMax = 50.0, -- 50.0 (Left movement)
+		["3A6A0310-5FC4-4C29-9D6C-F53CDC6C91AA"] = {
+			angularMomentumMultiplier = 150.0, -- 500.0
+			angularConstraintMin = -65.0, -- -65.0
+			angularConstraintMax = 65.0, -- 65.0
 		},
 		-- ChildRotationBodyData
-		["D2C031EA-5DC8-40FE-8BE6-8A1EC6A119FE"] = {
-			angularMomentumMultiplier = 500.0, -- 750.0 (F3: heavy cannon vertical movement speed)
-			angularConstraintMin = -20.0, -- -20.0 (up movement / do not tweak xD)
-			angularConstraintMax = 80.0, -- 40.0 (Down movement)
+		["D3C5F35D-EFBF-4667-8A9A-AEC8E1CE2326"] = {
+			angularMomentumMultiplier = 150.0, -- 500.0
+			angularConstraintMin = -65.0, -- -65.0
+			angularConstraintMax = 65.0, -- 65.0
+		},
+		-- ChildRotationBodyData
+		["C3A94D74-209E-4FA2-881D-A908E87F1174"] = {
+			angularMomentumMultiplier = 150.0, -- 500.0
+			angularConstraintMin = -65.0, -- -65.0
+			angularConstraintMax = 65.0, -- 65.0
+		},
+		-- ChildRotationBodyData
+		["9D8FD147-B3A2-4FCD-A5BE-FCE94C9B58C7"] = {
+			angularMomentumMultiplier = 150.0, -- 500.0
+			angularConstraintMin = -35.0, -- -35.0
+			angularConstraintMax = 35.0, -- 35.0
+		},
+		-- ChildRotationBodyData
+		["028E6877-90B0-4E41-9C07-4620C9EB57FD"] = {
+			angularMomentumMultiplier = 150.0, -- 500.0
+			angularConstraintMin = -35.0, -- -35.0
+			angularConstraintMax = 35.0, -- 35.0
+		},
+		-- ChildRotationBodyData
+		["8D8DEBEB-4EB4-42A8-B307-A8614A1B8AA5"] = {
+			angularMomentumMultiplier = 150.0, -- 500.0
+			angularConstraintMin = -35.0, -- -35.0
+			angularConstraintMax = 35.0, -- 35.0
+		},
+		-- ChildRotationBodyData
+		["F5D2BFC0-3F19-4F7D-BD54-4A5233F703AB"] = {
+			angularMomentumMultiplier = 150.0, -- 500.0
+			angularConstraintMin = -35.0, -- -35.0
+			angularConstraintMax = 35.0, -- 35.0
 		},
 	},
 }
 
--- -------
 
 --[[
 
