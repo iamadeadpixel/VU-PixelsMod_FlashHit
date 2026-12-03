@@ -1,45 +1,44 @@
-
 AmmoConfig = {
 	header = true, -- Turns on or off the console spam
-	}
+}
 
 Config = {
 	Enabled = true,
 	ByFileName = { -- This is the directory name and filename
 
 		Yoga = {
-		Yoga = true,
+			Yoga = true,
 
 		},
 
 		-- Pimped ammo for gunmaster mode
 		Gunmaster = {
-		-- tweaked gunmaster weapons
-		GMWeapons = true
+			-- tweaked gunmaster weapons
+			GMWeapons = true
 		},
 
-		Gadgets	= {
-		-- ONLY ONE CAN BE ACTIVE
-		-- tweak all type of explosion data on gadgets
-		Gadgets_EXPData_light = true,
-		Gadgets_EXPData_custom = false,
+		Gadgets = {
+			-- ONLY ONE CAN BE ACTIVE
+			-- tweak all type of explosion data on gadgets
+			Gadgets_EXPData_light = true,
+			Gadgets_EXPData_custom = false,
 
-		-- ONLY ONE CAN BE ACTIVE
-		-- tweak all type of gadgets
-		Gadgets_light = true,
-		Gadgets_custom = false,
+			-- ONLY ONE CAN BE ACTIVE
+			-- tweak all type of gadgets
+			Gadgets_light = true,
+			Gadgets_custom = false,
 		},
 
 		LandVehicles = {
-		-- ONLY ONE CAN BE ACTIVE
-		-- tweak vehicles
-		LandVehicles_light = true,
-		LandVehicles_custom = false,
+			-- ONLY ONE CAN BE ACTIVE
+			-- tweak vehicles
+			LandVehicles_light = true,
+			LandVehicles_custom = false,
 
-		LandVehicles_EXPData_light = true,
-		LandVehicles_EXPData_custom = false,
+			LandVehicles_EXPData_light = true,
+			LandVehicles_EXPData_custom = false,
 
-		Movement = true,
+			Movement = true,
 		},
 
 		PlayerMovement = { -- (OK)
@@ -53,7 +52,7 @@ Config = {
 
 		RadarSweepData = { -- (OK)
 			-- Sweepdata tweaks
-		-- ONLY ONE CAN BE ACTIVE
+			-- ONLY ONE CAN BE ACTIVE
 			RSD_Air_light = true,
 			RSD_Air_custom = false,
 			--
@@ -66,13 +65,13 @@ Config = {
 			-- tweak heli movement
 			Movement = true,
 			-- tweak heli & jet & Gun ship weapons
-		-- ONLY ONE CAN BE ACTIVE
+			-- ONLY ONE CAN BE ACTIVE
 			Air_Weapons_light = true,
 			Air_Weapons_custom = false,
 		},
 
 		Assault = {
-		-- ONLY ONE CAN BE ACTIVE
+			-- ONLY ONE CAN BE ACTIVE
 			-- tweak M320 & M26
 			Assault_gadgets_light = true,
 			Assault_gadgets_custom = false,
@@ -112,7 +111,7 @@ Config = {
 			Weapons = true,
 			-- tweak all recoil (false is recoil, true is no recoil)
 			Recoil = true,
-		-- No movement for sniperscopes ?
+			-- No movement for sniperscopes ?
 			SteadyScopes = true
 		},
 
@@ -121,7 +120,7 @@ Config = {
 			Weapons = true,
 			-- tweak all recoil (false is recoil, true is no recoil)
 			Recoil = false
-			},
+		},
 
 		Shotguns = {
 			-- tweak all shotgun bullet types
@@ -153,8 +152,6 @@ Config = {
 		Yoga_M1Abrams = true,
 		Yoga_M1128_Stryker = true,
 		Yoga_2S25_SPRUT_SD = true,
-		Yoga_STAR_1466_BM23 = true,
-		Yoga_HIMARS_M142 = true,
 
 		-- Water vehicles
 		Yoga_RHIB1 = true,
@@ -165,6 +162,10 @@ Config = {
 		Yoga_Venom = true,
 		Yoga_KA60_Kasatka = true,
 		Yoga_AC130 = true,
+		Yoga_AH1Z = true,
+		Yoga_Mi28 = true,
+		Yoga_AH6_Littlebird = true,
+		Yoga_Z_11w = true,
 
 		-- Light atack vehicles
 		Yoga_GAZ_3937_Vodnik = true,
@@ -181,9 +182,8 @@ Config = {
 		Yoga_VodnikModified_V2 = true,
 		Yoga_VanModified = true,
 		Yoga_HumveeModified = true,
-
-
-
+		Yoga_STAR_1466_BM23 = true,
+		Yoga_HIMARS_M142 = true,
 
 		-- Shared weapon data
 		Shared_Heat_Seekers = true,
@@ -592,7 +592,7 @@ Config = {
 
 		Mounted_Guns_A = true,
 		Mounted_Guns_B = true,
---		Mounted_guns_1 = true, -- Used as testing name
+		--		Mounted_guns_1 = true, -- Used as testing name
 		T90_HMG_ammo = true,
 		M1128_Stryker_Gunner_ammo = true,
 		Mounted_guns_Bursak = true,
@@ -671,4 +671,3 @@ Config = {
 		Z_11w_radarsweep = true
 	}
 }
-
